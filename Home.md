@@ -1,4 +1,4 @@
-# Documentation of implemented algorithms:
+# Documentation of implemented algorithms
 ## Dijkstra's algorithm
 [Description](https://neerc.ifmo.ru/wiki/index.php?title=%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC_%D0%94%D0%B5%D0%B9%D0%BA%D1%81%D1%82%D1%80%D1%8B)
 
@@ -39,3 +39,19 @@ The Floyd Warshall algorithm computes distance from all to all and the paths can
 [Description](https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC_%D0%9B%D0%B8)
 
 Lee's algorithm is actually just a version of bfs that explicitly stores "levels" of search and can only be used with unweighted graphs. Typically used for searching paths on a game map. Our implementation works for rectangular mazes defined by boolean arrays. You can also print the found path using print_maze_path.
+
+# Architectural documentation
+## Main components
+
+1) Converter - the class whose task is to convert between one graph's representation to another one.
+ Supported representations:
+ * // TODO
+ * 
+2) Graph algorithms
+
+## Testing
+### Functional testing
+//TODO
+
+### Benchmark testing
+`Google Benchmark` and `Boost Graph Library` are used to do benchmark testing. 
